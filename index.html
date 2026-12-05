@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ma'seda Nie 2026 · Youth Thanksgiving</title>
+<meta name="description" content="Ma'seda Nie – Musama Youth Fellowship Thanksgiving. Saturday 26 December 2026. Red carpet 4:00 PM, service 5:30 PM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A2A66;--blue:#1456C7;--sky:#EAF1FD;--gold:#C9A227;--ink:#0A2A66;--muted:#4A6396;--bg:#ffffff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+.serif{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+.k{font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.78rem}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;text-align:center;padding:36px 0 56px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-40%;background:repeating-conic-gradient(from 0deg at 50% 45%,rgba(255,255,255,.05) 0 4deg,transparent 4deg 10deg)}
+.hero>*{position:relative}
+.logos{display:flex;justify-content:space-between;align-items:center;max-width:560px;margin:0 auto 10px;padding:0 6px}
+.logos img{width:64px;height:64px;object-fit:contain}
+.logos .c{background:#fff;border-radius:50%;padding:4px}
+.hero .k{color:#BFD3F7}
+.hero h1{font-size:clamp(3rem,13vw,5.6rem);line-height:1;margin:10px 0 6px}
+.hero h1 span{color:#7FB0FF}
+.rule{width:120px;height:5px;background:var(--gold);border-radius:3px;margin:14px auto}
+.hero p.sub{font-size:1.05rem;color:#DCE7FB}
+.when{display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+.pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:40px;padding:8px 16px;font-weight:600;font-size:.95rem}
+
+/* countdown */
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:-34px auto 0;max-width:560px;position:relative;z-index:2}
+.count div{background:#fff;border-radius:16px;box-shadow:0 6px 20px rgba(10,42,102,.15);padding:14px 4px;text-align:center}
+.count b{display:block;font-size:2rem;font-weight:800;color:var(--blue);line-height:1.1}
+.count span{font-size:.72rem;font-weight:700;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+
+section{padding:44px 0 8px}
+h2{font-size:2rem;margin-bottom:6px}
+h2+p{color:var(--muted);margin-bottom:18px}
+
+.verse{background:var(--sky);border-left:6px solid var(--gold);border-radius:12px;padding:18px 20px;font-size:1.2rem;font-style:italic}
+.verse small{display:block;font-style:normal;font-weight:800;letter-spacing:.2em;color:var(--blue);font-size:.75rem;margin-top:8px}
+
+/* buttons / cards */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:520px){.grid2{grid-template-columns:1fr}}
+.card{border:2px solid #E3EAF6;border-radius:18px;padding:18px}
+.card h3{font-size:1.15rem;margin-bottom:4px}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:12px}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:0;border-radius:12px;padding:12px 18px;font:700 1rem Inter,sans-serif;cursor:pointer;text-decoration:none}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn:disabled{opacity:.5;cursor:default}
+input[type=text]{width:100%;font:600 1.05rem Inter,sans-serif;padding:12px 14px;border:2px solid #C9D8F2;border-radius:12px;margin-bottom:10px;color:var(--ink)}
+input[type=file]{margin-bottom:10px;max-width:100%}
+.preview{display:none;margin-top:14px;text-align:center}
+.preview img{max-width:100%;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+.note{font-size:.82rem;color:var(--muted);margin-top:8px}
+
+/* program */
+.prog{list-style:none}
+.prog li{display:flex;gap:14px;padding:12px 4px;border-bottom:1px solid #E3EAF6}
+.prog li b{min-width:58px;color:var(--blue)}
+.prog li.hi{background:var(--sky);border-radius:10px;border-bottom:0;padding:12px 10px;margin:4px -6px}
+.prog li small{display:block;color:var(--muted)}
+
+.soon{text-align:center;background:var(--sky);border-radius:18px;padding:26px 18px;color:var(--muted)}
+footer{background:var(--navy);color:#BFD3F7;text-align:center;padding:26px 18px;margin-top:44px;font-size:.9rem}
+footer b{color:#fff}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="logos"><img class="c" src="img/church.png" alt="Church logo"><img src="img/youth.png" alt="Youth logo"></div>
+    <div class="k">Musama Youth Fellowship · Accra East Circuit<br>presents</div>
+    <h1 class="serif">Ma’seda <span>Nie</span></h1><div class="k" style="color:#C9A227;font-size:1.1rem;letter-spacing:.5em">2026</div>
+    <div class="rule"></div>
+    <p class="sub">Youth Thanksgiving Service</p>
+    <div class="when">
+      <span class="pill">📅 Sat, 26 Dec 2026</span>
+      <span class="pill">🔴 Red carpet 4:00 PM</span>
+      <span class="pill">🙏🏾 Service 5:30 PM</span>
+      <span class="pill">📍 MDCC Nuagua Church Premises</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="count" id="count">
+    <div><b id="d">–</b><span>Days</span></div>
+    <div><b id="h">–</b><span>Hours</span></div>
+    <div><b id="m">–</b><span>Mins</span></div>
+    <div><b id="s">–</b><span>Secs</span></div>
+  </div>
+
+  <section>
+    <div class="verse">“Give thanks to the Lord, for he is good; his love endures forever.”<small>Psalm 107 : 1 · Memory verse</small></div>
+  </section>
+
+  <section id="live">
+    <h2 class="serif">Live &amp; Updates</h2>
+    <p>Check this page for the latest news. On the day, the live stream link appears here.</p>
+    <div class="card" style="border-color:#F3D2D2;background:#FFF7F7">
+      <h3>🔴 Watch live</h3>
+      <p id="liveText" style="margin-bottom:0">The live stream link will be posted here on Saturday, 26 December, from 4:00 PM.</p>
+    </div>
+    <ul class="prog" style="margin-top:14px" id="updates">
+      <li><b>5 Dec</b><div>Red Carpet Passes are open. Get yours below and share it on your status!</div></li>
+    </ul>
+  </section>
+
+  <section id="venue">
+    <h2 class="serif">Venue</h2>
+    <p>📍 MDCC Nuagua Church Premises</p>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=MDCC+Nuagua+Church" target="_blank" rel="noopener">🗺️ Get directions</a>
+  </section>
+
+  <section id="pass">
+    <h2 class="serif">Get your Red Carpet Pass</h2>
+    <p>Free. Type your name, download your pass and put it on your status. Show us you’re coming!</p>
+    <div class="grid2" style="grid-template-columns:1fr">
+      <div class="card">
+        <h3>🎟️ Red Carpet Pass</h3>
+        <p>Your name on an official Ma’seda Nie pass.</p>
+        <input type="text" id="passName" maxlength="28" placeholder="Your name (e.g. Ama Mensah)">
+        <button class="btn" id="passBtn">Make my pass</button>
+        <div class="preview" id="passPrev"><img id="passImg" alt="Your pass"><br><a class="btn gold" id="passDl" download="Maseda-Nie-Pass.png" style="margin-top:10px">⬇ Download</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="program">
+    <h2 class="serif">Programme</h2>
+    <p>Saturday, 26 December 2026 · MDCC Nuagua Church Premises</p>
+    <ul class="prog">
+      <li class="hi"><b>4:00</b><div>Red Carpet &amp; Photos<small>Guests arrive · dress code: blue, white or a touch of gold</small></div></li>
+      <li><b>5:30</b><div>Opening Prayer</div></li>
+      <li><b>5:35</b><div>Praise &amp; Worship</div></li>
+      <li><b>5:55</b><div>Welcome &amp; Scripture Reading<small>Psalm 107 : 1 – 9</small></div></li>
+      <li><b>6:05</b><div>Choreography</div></li>
+      <li class="hi"><b>6:15</b><div>Thanksgiving Ministrations · Part 1<small>Songs of praise from our youth</small></div></li>
+      <li><b>6:40</b><div>Ma’seda Moments<small>Testimonies</small></div></li>
+      <li><b>6:50</b><div>The Word</div></li>
+      <li><b>7:20</b><div>Thanksgiving Offering</div></li>
+      <li class="hi"><b>7:35</b><div>Thanksgiving Ministrations · Part 2<small>Songs of worship from our youth</small></div></li>
+      <li><b>7:50</b><div>Appreciation · Vote of Thanks</div></li>
+      <li><b>7:57</b><div>Closing Prayer &amp; Benediction</div></li>
+    </ul>
+  </section>
+
+
+</div>
+
+<footer>
+  <b>Ma’seda Nie 2026</b> · Musama Youth Fellowship, Accra East Circuit<br>Musama Disco Christo Church · We Win For Christ
+</footer>
+
+<script>
+// ---------- countdown ----------
+const TARGET = new Date('2026-12-26T16:00:00Z'); // 4:00 PM Ghana (GMT) = red carpet opens
+function tick() {
+  let t = Math.max(0, TARGET - new Date());
+  const d = Math.floor(t / 864e5); t -= d * 864e5;
+  const h = Math.floor(t / 36e5); t -= h * 36e5;
+  const m = Math.floor(t / 6e4); t -= m * 6e4;
+  const s = Math.floor(t / 1e3);
+  for (const [id, v] of [['d', d], ['h', h], ['m', m], ['s', s]]) document.getElementById(id).textContent = String(v).padStart(2, '0');
+  if (TARGET - new Date() <= 0) document.getElementById('count').innerHTML = '<div style="grid-column:1/-1"><b>It’s today! 🙌🏾</b><span>See you on the red carpet</span></div>';
+}
+tick(); setInterval(tick, 1000);
+
+// ---------- shared drawing helpers ----------
+const NAVY = '#0A2A66', BLUE = '#1456C7', GOLD = '#C9A227', SKY = '#BFD3F7';
+const load = src => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
+const fontsReady = () => Promise.all([document.fonts.load('80px "DM Serif Display"'), document.fonts.load('800 40px Inter'), document.fonts.load('600 40px Inter')]).catch(() => {});
+function spaced(ctx, text, x, y, spacing) { // letter-spaced centred text
+  const chars = [...text]; const w = chars.reduce((a, c) => a + ctx.measureText(c).width, 0) + spacing * (chars.length - 1);
+  let cx = x - w / 2; for (const c of chars) { ctx.fillText(c, cx + ctx.measureText(c).width / 2, y); cx += ctx.measureText(c).width + spacing; }
+}
+function rays(ctx, cx, cy, r1, r2, alpha) {
+  ctx.save(); ctx.strokeStyle = `rgba(255,255,255,${alpha})`; ctx.lineCap = 'round';
+  for (let i = 0; i < 72; i++) { const a = Math.PI * 2 * i / 72; ctx.lineWidth = i % 2 ? 3 : 6;
+    ctx.beginPath(); ctx.moveTo(cx + r1 * Math.cos(a), cy + r1 * Math.sin(a)); ctx.lineTo(cx + r2 * Math.cos(a), cy + r2 * Math.sin(a)); ctx.stroke(); }
+  ctx.restore();
+}
+function titleLine(ctx, y, size) {
+  ctx.font = `${size}px "DM Serif Display", Georgia, serif`; ctx.textAlign = 'left';
+  const a = 'Ma’seda ', b = 'Nie', wa = ctx.measureText(a).width, wb = ctx.measureText(b).width, x = (ctx.canvas.width - wa - wb) / 2;
+  ctx.fillStyle = '#fff'; ctx.fillText(a, x, y); ctx.fillStyle = '#7FB0FF'; ctx.fillText(b, x + wa, y); ctx.textAlign = 'center';
+}
+
+// ---------- Red Carpet Pass (1080 x 1920) ----------
+async function makePass(name) {
+  await fontsReady();
+  const [church, youth] = await Promise.all([load('img/church.png'), load('img/youth.png')]);
+  const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; const x = c.getContext('2d');
+  x.fillStyle = NAVY; x.fillRect(0, 0, 1080, 1920); rays(x, 540, 640, 200, 1300, .05);
+  // gold frame
+  x.strokeStyle = GOLD; x.lineWidth = 10; x.strokeRect(50, 50, 980, 1820); x.lineWidth = 3; x.strokeRect(72, 72, 936, 1776);
+  // logos
+  x.save(); x.fillStyle = '#fff'; x.beginPath(); x.arc(220, 230, 95, 0, Math.PI * 2); x.fill(); x.clip(); x.drawImage(church, 135, 145, 170, 170); x.restore();
+  x.drawImage(youth, 775, 140, 180, 180);
+  x.textAlign = 'center'; x.fillStyle = SKY; x.font = '800 30px Inter'; spaced(x, 'MUSAMA YOUTH FELLOWSHIP', 540, 400, 8); x.fillStyle = GOLD; x.font = '800 24px Inter'; spaced(x, 'ACCRA EAST CIRCUIT', 540, 445, 8);
+  titleLine(x, 600, 170);
+  x.fillStyle = GOLD; x.font = '800 34px Inter'; spaced(x, '2026', 540, 668, 22); x.fillRect(390, 700, 300, 8);
+  // ticket body
+  x.fillStyle = '#fff'; const top = 760, h = 760; x.beginPath(); x.roundRect(110, top, 860, h, 30); x.fill();
+  // ticket notches
+  x.fillStyle = NAVY; x.beginPath(); x.arc(110, top + 470, 34, 0, Math.PI * 2); x.arc(970, top + 470, 34, 0, Math.PI * 2); x.fill();
+  x.setLineDash([16, 14]); x.strokeStyle = '#C9D8F2'; x.lineWidth = 4; x.beginPath(); x.moveTo(160, top + 470); x.lineTo(920, top + 470); x.stroke(); x.setLineDash([]);
+  x.fillStyle = BLUE; x.font = '800 36px Inter'; spaced(x, 'RED CARPET PASS', 540, top + 95, 12);
+  x.fillStyle = '#4A6396'; x.font = '600 30px Inter'; x.fillText('This pass belongs to', 540, top + 190);
+  // name, shrink to fit
+  let fs = 110; x.font = `${fs}px "DM Serif Display", Georgia, serif`;
+  while (x.measureText(name).width > 760 && fs > 50) { fs -= 4; x.font = `${fs}px "DM Serif Display", Georgia, serif`; }
+  x.fillStyle = NAVY; x.fillText(name, 540, top + 320);
+  x.fillStyle = GOLD; x.fillRect(440, top + 360, 200, 6);
+  x.fillStyle = NAVY; x.font = '800 30px Inter';
+  const cols = [['DATE', 'Sat 26 Dec'], ['RED CARPET', '4:00 PM'], ['SERVICE', '5:30 PM']];
+  cols.forEach(([k, v], i) => { const cx = 250 + i * 290; x.fillStyle = BLUE; x.font = '800 22px Inter'; spaced(x, k, cx, top + 560, 5);
+    x.fillStyle = NAVY; x.font = '800 38px Inter'; x.fillText(v, cx, top + 615); });
+  x.fillStyle = NAVY; x.font = '700 30px Inter'; x.fillText('📍 MDCC Nuagua Church Premises', 540, top + 680); x.fillStyle = '#4A6396'; x.font = '600 22px Inter'; x.fillText('Dress code: blue, white or a touch of gold', 540, top + 725);
+  // verse + hashtag
+  x.fillStyle = '#fff'; x.font = 'italic 40px Georgia, serif'; x.fillText('“Give thanks to the Lord, for he is good;', 540, 1640); x.fillText('his love endures forever.”', 540, 1695);
+  x.fillStyle = GOLD; x.font = '800 26px Inter'; spaced(x, 'PSALM 107 : 1   ·   #MASEDANIE2026', 540, 1770, 5);
+  return c.toDataURL('image/png');
+}
+
+// ---------- wire up ----------
+const $ = id => document.getElementById(id);
+$('passBtn').onclick = async () => {
+  const n = $('passName').value.trim(); if (!n) { $('passName').focus(); return; }
+  $('passBtn').disabled = true; $('passBtn').textContent = 'Making…';
+  const url = await makePass(n); $('passImg').src = url; $('passDl').href = url;
+  $('passDl').download = 'Maseda-Nie-Pass-' + n.replace(/[^a-z0-9]+/gi, '-') + '.png';
+  $('passPrev').style.display = 'block'; $('passBtn').disabled = false; $('passBtn').textContent = 'Make my pass';
+};
+// preview hook for checking the design: index.html?preview=pass
+if (new URLSearchParams(location.search).get('preview') === 'pass') makePass('Ama Mensah').then(u => { document.body.innerHTML = `<img src="${u}" style="width:1080px;display:block">`; });
+</script>
+</body>
+</html>
+
+
+
+
